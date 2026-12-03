@@ -1,0 +1,27 @@
+nivel "Bosque de las Sombras" _|
+    escenario "Camino principal" :D
+    ent vida -> 100 :D
+    dec velocidad -> 2.5 :D
+    cad jugador -> "Explorador" :D
+    ent monedas -> 0 :D
+
+    obstaculo "Roca grande" en -| 4, 6 |- :D
+    recompensa "Moneda dorada" en -| 9, 3 |- :D
+
+    vida > 50 ? _|
+        << "Camino seguro para " + jugador, vida :D
+    |_ vida > 0 ?? _|
+        << "Jugador herido" :D
+    |_ ?! _|
+        << "Fin de partida" :D
+    |_
+
+    monedas < 3 ~ _|
+        monedas -> monedas + 1 :D
+        << "Moneda recolectada:", monedas :D
+    |_
+
+    evento "Abrir portal" cuando monedas >= 3 && vida > 0 _|
+        << "Portal desbloqueado con exito!" :D
+    |_
+|_

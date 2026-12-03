@@ -1,0 +1,58 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Bola: Plataforma Web (Servidor + API)",
+            "request": "launch",
+            "mainClass": "com.bola.BolaServer",
+            "projectName": "Bola",
+            "cwd": "${workspaceFolder}"
+        },
+        {
+            "type": "java",
+            "name": "Bola: bosque_valido.bol",
+            "request": "launch",
+            "mainClass": "com.bola.Main",
+            "projectName": "Bola",
+            "cwd": "${workspaceFolder}",
+            "args": "bosque_valido.bol"
+        },
+        {
+            "type": "java",
+            "name": "Bola: test_valido_tipos_y_anidados.bol",
+            "request": "launch",
+            "mainClass": "com.bola.Main",
+            "projectName": "Bola",
+            "cwd": "${workspaceFolder}",
+            "args": "test_valido_tipos_y_anidados.bol"
+        },
+        {
+            "type": "java",
+            "name": "Bola: test_invalido_variables.bol (Semántico)",
+            "request": "launch",
+            "mainClass": "com.bola.Main",
+            "projectName": "Bola",
+            "cwd": "${workspaceFolder}",
+            "args": "test_invalido_variables.bol"
+        },
+        {
+            "type": "java",
+            "name": "Bola: test_invalido_tipos_y_operaciones.bol (Semántico)",
+            "request": "launch",
+            "mainClass": "com.bola.Main",
+            "projectName": "Bola",
+            "cwd": "${workspaceFolder}",
+            "args": "test_invalido_tipos_y_operaciones.bol"
+        },
+        {
+            "type": "java",
+            "name": "Bola: Ejecutar Todos los Casos",
+            "request": "launch",
+            "mainClass": "com.bola.Main",
+            "projectName": "Bola",
+            "cwd": "${workspaceFolder}",
+            "args": "bosque_valido.bol expresiones_valido.bol test_valido_tipos_y_anidados.bol test_invalido_variables.bol test_invalido_tipos_y_operaciones.bol"
+        }
+    ]
+}

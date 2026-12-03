@@ -1,0 +1,38 @@
+nivel "Prueba_Errores_Tipos" _|
+    ent vida -> 100 :D
+    dec velocidad -> 3.5 :D
+    cad nombre -> "BOLA" :D
+
+    // Asignar cad a ent
+    ent nivelNumero -> "Nivel Uno" :D
+
+    // Asignar cad a dec
+    dec gravedad -> "fuerte" :D
+
+    // Asignar ent a cad
+    cad titulo -> 999 :D
+
+    // Asignar dec a ent
+    vida -> 85.5 :D
+
+    // Multiplicar cadenas
+    cad textoMultiplicado -> "fuego" * "hielo" :D
+
+    // Restar cadena con numero
+    ent danioRestado -> "espada" - 10 :D
+
+    // Division entre cero
+    ent ratio -> 100 / 0 :D
+
+    // Coordenada no numerica
+    obstaculo "Trampa Falsa" en -| "izquierda", 10 |- :D
+
+    // Condicion no booleana
+    "siempre_activo" ? _|
+        << "Condicion invalida" :D
+    |_ 1 > 0 ?? _|
+        << "Alternativa" :D
+    |_ ?! _|
+        << "Fin" :D
+    |_
+|_

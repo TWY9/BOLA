@@ -1,0 +1,4 @@
+// BOLA - Error sintáctico/léxico: Identificador inválido iniciado por dígito
+nivel "Error Identificador" _|
+    ent 1vida -> 100 :D
+|_

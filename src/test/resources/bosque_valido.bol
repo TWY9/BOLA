@@ -1,0 +1,32 @@
+// BOLA - Ejemplo integral del diseño de un nivel.
+nivel "Bosque de las Sombras" _|
+    escenario "Camino principal" :D
+    ent vida -> 100 :D
+    dec velocidad -> 2.5 :D
+    cad jugador -> "explorador" :D
+    ent monedas -> 0 :D
+ 
+    obstaculo "Roca grande" en -| 4, 6 |- :D
+    obstaculo "Pinchos" en -| 8, 2 |- :D
+    recompensa "Moneda dorada" en -| 9, 3 |- :D
+ 
+    vida > 50 ? _|
+        << "Camino seguro", vida :D
+    |_ vida > 0 ?? _|
+        << "Jugador herido" :D
+    |_ ?! _|
+        << "Fin de partida" :D
+    |_
+ 
+    monedas < 3 ~ _|
+        monedas -> monedas + 1 :D
+    |_
+ 
+    !~ _|
+        velocidad -> velocidad + 0.5 ;D
+    |_ velocidad < 5 ~ :D
+ 
+    evento "Abrir portal" cuando monedas >= 3 && vida > 0 _|
+        << "Portal desbloqueado" :D
+    |_
+|_

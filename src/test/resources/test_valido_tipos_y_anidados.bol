@@ -1,0 +1,50 @@
+nivel "Nivel_Prueba_Valida" _|
+    ent vidas -> 3 :D
+    ent puntos -> 150 :D
+    dec velocidad -> 1.75 :D
+    dec gravedad -> 9.8 :D
+    cad heroe -> "Caballero" :D
+    cad mensaje -> "Bienvenido al juego" :D
+
+    escenario "Castillo Antiguo" :D
+    obstaculo "Puerta magica" en -| 10, 20 |- :D
+    recompensa "Pocion vida" en -| 12, 25 |- :D
+
+    puntos -> puntos + 50 * 2 :D
+    velocidad -> velocidad * 2.0 - 0.5 :D
+    cad estado -> heroe + " listo para luchar" :D
+
+    << mensaje, estado, vidas, puntos, velocidad :D
+
+    // Decisiones anidadas (? / ?? / ?!)
+    vidas > 0 ? _|
+        << "Heroe con vida" :D
+        puntos >= 200 ? _|
+            << "Puntuacion alta alcanzada" :D
+            vidas -> vidas + 1 :D
+        |_ puntos >= 100 ?? _|
+            << "Puntuacion media" :D
+        |_ ?! _|
+            << "Puntuacion inicial" :D
+        |_
+    |_ vidas == 0 ?? _|
+        << "Ultima oportunidad" :D
+    |_ ?! _|
+        << "Heroe derrotado" :D
+    |_
+
+    // Ciclo previo
+    vidas < 5 ~ _|
+        vidas -> vidas + 1 :D
+        << "Vida incrementada", vidas :D
+    |_
+
+    // Ciclo posterior
+    !~ _|
+        puntos -> puntos + 10 :D
+    |_ puntos < 280 ~ :D
+
+    evento "FinalizarNivel" cuando vidas >= 3 && puntos > 250 _|
+        << "Nivel completado con exito!" :D
+    |_
+|_

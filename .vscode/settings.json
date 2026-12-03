@@ -1,0 +1,12 @@
+{
+    "java.jdt.ls.java.home": "/home/twisty/.local/jdk17",
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-17",
+            "path": "/home/twisty/.local/jdk17",
+            "default": true
+        }
+    ],
+    "maven.executable.path": "/home/twisty/.local/bin/mvn",
+    "maven.terminal.useJavaHome": true
+}

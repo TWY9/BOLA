@@ -1,0 +1,4 @@
+// BOLA - Error sintáctico: Declaración sin terminador :D o ;D
+nivel "Error Terminador" _|
+    ent vida -> 100
+|_

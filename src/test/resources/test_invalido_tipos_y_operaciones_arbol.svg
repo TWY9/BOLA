@@ -1,0 +1,560 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="10130" height="750" viewBox="0 0 10130 750">
+  <defs>
+    <style>
+      .line { stroke: #6366f1; stroke-width: 1.5; }
+      .rule-box { fill: #1e1b4b; stroke: #818cf8; stroke-width: 1.5; rx: 8; }
+      .term-box { fill: #064e3b; stroke: #34d399; stroke-width: 1.5; rx: 8; }
+      .rule-text { fill: #e0e7ff; font-family: monospace; font-size: 12px; text-anchor: middle; dominant-baseline: middle; font-weight: bold; }
+      .term-text { fill: #a7f3d0; font-family: monospace; font-size: 11px; text-anchor: middle; dominant-baseline: middle; }
+    </style>
+  </defs>
+  <rect width="100%" height="100%" fill="#0f172a"/>
+  <path class="line" d="M 5055.0 54.0 C 5055.0 72.5, 5012.5 72.5, 5012.5 91.0" />
+  <path class="line" d="M 5012.5 119.0 C 5012.5 137.5, 82.5 137.5, 82.5 156.0" />
+  <path class="line" d="M 5012.5 119.0 C 5012.5 137.5, 278.5 137.5, 278.5 156.0" />
+  <path class="line" d="M 5012.5 119.0 C 5012.5 137.5, 5208.5 137.5, 5208.5 156.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 474.5 202.5, 474.5 221.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 742.8 202.5, 742.8 221.0" />
+  <path class="line" d="M 742.8 249.0 C 742.8 267.5, 742.8 267.5, 742.8 286.0" />
+  <path class="line" d="M 742.8 314.0 C 742.8 332.5, 559.5 332.5, 559.5 351.0" />
+  <path class="line" d="M 559.5 379.0 C 559.5 397.5, 559.5 397.5, 559.5 416.0" />
+  <path class="line" d="M 742.8 314.0 C 742.8 332.5, 644.5 332.5, 644.5 351.0" />
+  <path class="line" d="M 742.8 314.0 C 742.8 332.5, 729.5 332.5, 729.5 351.0" />
+  <path class="line" d="M 742.8 314.0 C 742.8 332.5, 827.8 332.5, 827.8 351.0" />
+  <path class="line" d="M 827.8 379.0 C 827.8 397.5, 819.3 397.5, 819.3 416.0" />
+  <path class="line" d="M 819.3 444.0 C 819.3 462.5, 814.5 462.5, 814.5 481.0" />
+  <path class="line" d="M 742.8 314.0 C 742.8 332.5, 926.0 332.5, 926.0 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 1207.5 202.5, 1207.5 221.0" />
+  <path class="line" d="M 1207.5 249.0 C 1207.5 267.5, 1207.5 267.5, 1207.5 286.0" />
+  <path class="line" d="M 1207.5 314.0 C 1207.5 332.5, 1011.0 332.5, 1011.0 351.0" />
+  <path class="line" d="M 1011.0 379.0 C 1011.0 397.5, 1011.0 397.5, 1011.0 416.0" />
+  <path class="line" d="M 1207.5 314.0 C 1207.5 332.5, 1109.3 332.5, 1109.3 351.0" />
+  <path class="line" d="M 1207.5 314.0 C 1207.5 332.5, 1207.5 332.5, 1207.5 351.0" />
+  <path class="line" d="M 1207.5 314.0 C 1207.5 332.5, 1305.8 332.5, 1305.8 351.0" />
+  <path class="line" d="M 1305.8 379.0 C 1305.8 397.5, 1297.3 397.5, 1297.3 416.0" />
+  <path class="line" d="M 1297.3 444.0 C 1297.3 462.5, 1292.5 462.5, 1292.5 481.0" />
+  <path class="line" d="M 1207.5 314.0 C 1207.5 332.5, 1404.0 332.5, 1404.0 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 1702.5 202.5, 1702.5 221.0" />
+  <path class="line" d="M 1702.5 249.0 C 1702.5 267.5, 1702.5 267.5, 1702.5 286.0" />
+  <path class="line" d="M 1702.5 314.0 C 1702.5 332.5, 1489.0 332.5, 1489.0 351.0" />
+  <path class="line" d="M 1489.0 379.0 C 1489.0 397.5, 1489.0 397.5, 1489.0 416.0" />
+  <path class="line" d="M 1702.5 314.0 C 1702.5 332.5, 1574.5 332.5, 1574.5 351.0" />
+  <path class="line" d="M 1702.5 314.0 C 1702.5 332.5, 1660.0 332.5, 1660.0 351.0" />
+  <path class="line" d="M 1702.5 314.0 C 1702.5 332.5, 1788.0 332.5, 1788.0 351.0" />
+  <path class="line" d="M 1788.0 379.0 C 1788.0 397.5, 1788.0 397.5, 1788.0 416.0" />
+  <path class="line" d="M 1788.0 444.0 C 1788.0 462.5, 1788.0 462.5, 1788.0 481.0" />
+  <path class="line" d="M 1702.5 314.0 C 1702.5 332.5, 1916.0 332.5, 1916.0 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 2257.0 202.5, 2257.0 221.0" />
+  <path class="line" d="M 2257.0 249.0 C 2257.0 267.5, 2257.0 267.5, 2257.0 286.0" />
+  <path class="line" d="M 2257.0 314.0 C 2257.0 332.5, 2001.0 332.5, 2001.0 351.0" />
+  <path class="line" d="M 2001.0 379.0 C 2001.0 397.5, 2001.0 397.5, 2001.0 416.0" />
+  <path class="line" d="M 2257.0 314.0 C 2257.0 332.5, 2107.8 332.5, 2107.8 351.0" />
+  <path class="line" d="M 2257.0 314.0 C 2257.0 332.5, 2214.5 332.5, 2214.5 351.0" />
+  <path class="line" d="M 2257.0 314.0 C 2257.0 332.5, 2363.8 332.5, 2363.8 351.0" />
+  <path class="line" d="M 2363.8 379.0 C 2363.8 397.5, 2363.8 397.5, 2363.8 416.0" />
+  <path class="line" d="M 2363.8 444.0 C 2363.8 462.5, 2363.8 462.5, 2363.8 481.0" />
+  <path class="line" d="M 2257.0 314.0 C 2257.0 332.5, 2513.0 332.5, 2513.0 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 2828.5 202.5, 2828.5 221.0" />
+  <path class="line" d="M 2828.5 249.0 C 2828.5 267.5, 2828.5 267.5, 2828.5 286.0" />
+  <path class="line" d="M 2828.5 314.0 C 2828.5 332.5, 2598.0 332.5, 2598.0 351.0" />
+  <path class="line" d="M 2598.0 379.0 C 2598.0 397.5, 2598.0 397.5, 2598.0 416.0" />
+  <path class="line" d="M 2828.5 314.0 C 2828.5 332.5, 2692.0 332.5, 2692.0 351.0" />
+  <path class="line" d="M 2828.5 314.0 C 2828.5 332.5, 2786.0 332.5, 2786.0 351.0" />
+  <path class="line" d="M 2828.5 314.0 C 2828.5 332.5, 2922.5 332.5, 2922.5 351.0" />
+  <path class="line" d="M 2922.5 379.0 C 2922.5 397.5, 2922.5 397.5, 2922.5 416.0" />
+  <path class="line" d="M 2922.5 444.0 C 2922.5 462.5, 2922.5 462.5, 2922.5 481.0" />
+  <path class="line" d="M 2828.5 314.0 C 2828.5 332.5, 3059.0 332.5, 3059.0 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 3327.8 202.5, 3327.8 221.0" />
+  <path class="line" d="M 3327.8 249.0 C 3327.8 267.5, 3327.8 267.5, 3327.8 286.0" />
+  <path class="line" d="M 3327.8 314.0 C 3327.8 332.5, 3144.0 332.5, 3144.0 351.0" />
+  <path class="line" d="M 3144.0 379.0 C 3144.0 397.5, 3144.0 397.5, 3144.0 416.0" />
+  <path class="line" d="M 3327.8 314.0 C 3327.8 332.5, 3229.5 332.5, 3229.5 351.0" />
+  <path class="line" d="M 3327.8 314.0 C 3327.8 332.5, 3315.0 332.5, 3315.0 351.0" />
+  <path class="line" d="M 3327.8 314.0 C 3327.8 332.5, 3413.3 332.5, 3413.3 351.0" />
+  <path class="line" d="M 3413.3 379.0 C 3413.3 397.5, 3404.8 397.5, 3404.8 416.0" />
+  <path class="line" d="M 3404.8 444.0 C 3404.8 462.5, 3400.0 462.5, 3400.0 481.0" />
+  <path class="line" d="M 3327.8 314.0 C 3327.8 332.5, 3511.5 332.5, 3511.5 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 3737.3 202.5, 3737.3 221.0" />
+  <path class="line" d="M 3737.3 249.0 C 3737.3 267.5, 3737.3 267.5, 3737.3 286.0" />
+  <path class="line" d="M 3737.3 314.0 C 3737.3 332.5, 3596.5 332.5, 3596.5 351.0" />
+  <path class="line" d="M 3737.3 314.0 C 3737.3 332.5, 3681.5 332.5, 3681.5 351.0" />
+  <path class="line" d="M 3737.3 314.0 C 3737.3 332.5, 3779.8 332.5, 3779.8 351.0" />
+  <path class="line" d="M 3779.8 379.0 C 3779.8 397.5, 3771.3 397.5, 3771.3 416.0" />
+  <path class="line" d="M 3771.3 444.0 C 3771.3 462.5, 3766.5 462.5, 3766.5 481.0" />
+  <path class="line" d="M 3737.3 314.0 C 3737.3 332.5, 3878.0 332.5, 3878.0 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 4359.8 202.5, 4359.8 221.0" />
+  <path class="line" d="M 4359.8 249.0 C 4359.8 267.5, 4359.8 267.5, 4359.8 286.0" />
+  <path class="line" d="M 4359.8 314.0 C 4359.8 332.5, 3963.0 332.5, 3963.0 351.0" />
+  <path class="line" d="M 3963.0 379.0 C 3963.0 397.5, 3963.0 397.5, 3963.0 416.0" />
+  <path class="line" d="M 4359.8 314.0 C 4359.8 332.5, 4095.3 332.5, 4095.3 351.0" />
+  <path class="line" d="M 4359.8 314.0 C 4359.8 332.5, 4227.5 332.5, 4227.5 351.0" />
+  <path class="line" d="M 4359.8 314.0 C 4359.8 332.5, 4492.0 332.5, 4492.0 351.0" />
+  <path class="line" d="M 4492.0 379.0 C 4492.0 397.5, 4359.8 397.5, 4359.8 416.0" />
+  <path class="line" d="M 4359.8 444.0 C 4359.8 462.5, 4359.8 462.5, 4359.8 481.0" />
+  <path class="line" d="M 4359.8 509.0 C 4359.8 527.5, 4359.8 527.5, 4359.8 546.0" />
+  <path class="line" d="M 4492.0 379.0 C 4492.0 397.5, 4492.0 397.5, 4492.0 416.0" />
+  <path class="line" d="M 4492.0 379.0 C 4492.0 397.5, 4624.3 397.5, 4624.3 416.0" />
+  <path class="line" d="M 4624.3 444.0 C 4624.3 462.5, 4624.3 462.5, 4624.3 481.0" />
+  <path class="line" d="M 4624.3 509.0 C 4624.3 527.5, 4624.3 527.5, 4624.3 546.0" />
+  <path class="line" d="M 4359.8 314.0 C 4359.8 332.5, 4756.5 332.5, 4756.5 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 5187.3 202.5, 5187.3 221.0" />
+  <path class="line" d="M 5187.3 249.0 C 5187.3 267.5, 5187.3 267.5, 5187.3 286.0" />
+  <path class="line" d="M 5187.3 314.0 C 5187.3 332.5, 4841.5 332.5, 4841.5 351.0" />
+  <path class="line" d="M 4841.5 379.0 C 4841.5 397.5, 4841.5 397.5, 4841.5 416.0" />
+  <path class="line" d="M 5187.3 314.0 C 5187.3 332.5, 4952.5 332.5, 4952.5 351.0" />
+  <path class="line" d="M 5187.3 314.0 C 5187.3 332.5, 5063.5 332.5, 5063.5 351.0" />
+  <path class="line" d="M 5187.3 314.0 C 5187.3 332.5, 5298.3 332.5, 5298.3 351.0" />
+  <path class="line" d="M 5298.3 379.0 C 5298.3 397.5, 5200.0 397.5, 5200.0 416.0" />
+  <path class="line" d="M 5200.0 444.0 C 5200.0 462.5, 5200.0 462.5, 5200.0 481.0" />
+  <path class="line" d="M 5200.0 509.0 C 5200.0 527.5, 5200.0 527.5, 5200.0 546.0" />
+  <path class="line" d="M 5298.3 379.0 C 5298.3 397.5, 5336.5 397.5, 5336.5 416.0" />
+  <path class="line" d="M 5298.3 379.0 C 5298.3 397.5, 5434.8 397.5, 5434.8 416.0" />
+  <path class="line" d="M 5434.8 444.0 C 5434.8 462.5, 5426.3 462.5, 5426.3 481.0" />
+  <path class="line" d="M 5426.3 509.0 C 5426.3 527.5, 5421.5 527.5, 5421.5 546.0" />
+  <path class="line" d="M 5187.3 314.0 C 5187.3 332.5, 5533.0 332.5, 5533.0 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 5899.5 202.5, 5899.5 221.0" />
+  <path class="line" d="M 5899.5 249.0 C 5899.5 267.5, 5899.5 267.5, 5899.5 286.0" />
+  <path class="line" d="M 5899.5 314.0 C 5899.5 332.5, 5618.0 332.5, 5618.0 351.0" />
+  <path class="line" d="M 5618.0 379.0 C 5618.0 397.5, 5618.0 397.5, 5618.0 416.0" />
+  <path class="line" d="M 5899.5 314.0 C 5899.5 332.5, 5703.0 332.5, 5703.0 351.0" />
+  <path class="line" d="M 5899.5 314.0 C 5899.5 332.5, 5788.0 332.5, 5788.0 351.0" />
+  <path class="line" d="M 5899.5 314.0 C 5899.5 332.5, 5984.5 332.5, 5984.5 351.0" />
+  <path class="line" d="M 5984.5 379.0 C 5984.5 397.5, 5886.3 397.5, 5886.3 416.0" />
+  <path class="line" d="M 5886.3 444.0 C 5886.3 462.5, 5877.8 462.5, 5877.8 481.0" />
+  <path class="line" d="M 5877.8 509.0 C 5877.8 527.5, 5873.0 527.5, 5873.0 546.0" />
+  <path class="line" d="M 5984.5 379.0 C 5984.5 397.5, 5984.5 397.5, 5984.5 416.0" />
+  <path class="line" d="M 5984.5 379.0 C 5984.5 397.5, 6082.8 397.5, 6082.8 416.0" />
+  <path class="line" d="M 6082.8 444.0 C 6082.8 462.5, 6074.3 462.5, 6074.3 481.0" />
+  <path class="line" d="M 6074.3 509.0 C 6074.3 527.5, 6069.5 527.5, 6069.5 546.0" />
+  <path class="line" d="M 5899.5 314.0 C 5899.5 332.5, 6181.0 332.5, 6181.0 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 6773.8 202.5, 6773.8 221.0" />
+  <path class="line" d="M 6773.8 249.0 C 6773.8 267.5, 6773.8 267.5, 6773.8 286.0" />
+  <path class="line" d="M 6773.8 314.0 C 6773.8 332.5, 6279.3 332.5, 6279.3 351.0" />
+  <path class="line" d="M 6773.8 314.0 C 6773.8 332.5, 6454.5 332.5, 6454.5 351.0" />
+  <path class="line" d="M 6773.8 314.0 C 6773.8 332.5, 6616.5 332.5, 6616.5 351.0" />
+  <path class="line" d="M 6773.8 314.0 C 6773.8 332.5, 6949.0 332.5, 6949.0 351.0" />
+  <path class="line" d="M 6949.0 379.0 C 6949.0 397.5, 6701.5 397.5, 6701.5 416.0" />
+  <path class="line" d="M 6949.0 379.0 C 6949.0 397.5, 6850.8 397.5, 6850.8 416.0" />
+  <path class="line" d="M 6850.8 444.0 C 6850.8 462.5, 6850.8 462.5, 6850.8 481.0" />
+  <path class="line" d="M 6850.8 509.0 C 6850.8 527.5, 6850.8 527.5, 6850.8 546.0" />
+  <path class="line" d="M 6949.0 379.0 C 6949.0 397.5, 7000.0 397.5, 7000.0 416.0" />
+  <path class="line" d="M 6949.0 379.0 C 6949.0 397.5, 7098.3 397.5, 7098.3 416.0" />
+  <path class="line" d="M 7098.3 444.0 C 7098.3 462.5, 7089.8 462.5, 7089.8 481.0" />
+  <path class="line" d="M 7089.8 509.0 C 7089.8 527.5, 7085.0 527.5, 7085.0 546.0" />
+  <path class="line" d="M 6949.0 379.0 C 6949.0 397.5, 7196.5 397.5, 7196.5 416.0" />
+  <path class="line" d="M 6773.8 314.0 C 6773.8 332.5, 7281.5 332.5, 7281.5 351.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 8612.0 202.5, 8612.0 221.0" />
+  <path class="line" d="M 8612.0 249.0 C 8612.0 267.5, 8612.0 267.5, 8612.0 286.0" />
+  <path class="line" d="M 8612.0 314.0 C 8612.0 332.5, 7452.0 332.5, 7452.0 351.0" />
+  <path class="line" d="M 7452.0 379.0 C 7452.0 397.5, 7452.0 397.5, 7452.0 416.0" />
+  <path class="line" d="M 7452.0 444.0 C 7452.0 462.5, 7452.0 462.5, 7452.0 481.0" />
+  <path class="line" d="M 8612.0 314.0 C 8612.0 332.5, 7622.5 332.5, 7622.5 351.0" />
+  <path class="line" d="M 8612.0 314.0 C 8612.0 332.5, 7989.0 332.5, 7989.0 351.0" />
+  <path class="line" d="M 7989.0 379.0 C 7989.0 397.5, 7707.5 397.5, 7707.5 416.0" />
+  <path class="line" d="M 7989.0 379.0 C 7989.0 397.5, 7989.0 397.5, 7989.0 416.0" />
+  <path class="line" d="M 7989.0 444.0 C 7989.0 462.5, 7989.0 462.5, 7989.0 481.0" />
+  <path class="line" d="M 7989.0 509.0 C 7989.0 527.5, 7801.5 527.5, 7801.5 546.0" />
+  <path class="line" d="M 7989.0 509.0 C 7989.0 527.5, 7998.0 527.5, 7998.0 546.0" />
+  <path class="line" d="M 7998.0 574.0 C 7998.0 592.5, 7998.0 592.5, 7998.0 611.0" />
+  <path class="line" d="M 7998.0 639.0 C 7998.0 657.5, 7998.0 657.5, 7998.0 676.0" />
+  <path class="line" d="M 7989.0 509.0 C 7989.0 527.5, 8185.5 527.5, 8185.5 546.0" />
+  <path class="line" d="M 7989.0 379.0 C 7989.0 397.5, 8270.5 397.5, 8270.5 416.0" />
+  <path class="line" d="M 8612.0 314.0 C 8612.0 332.5, 8467.0 332.5, 8467.0 351.0" />
+  <path class="line" d="M 8467.0 379.0 C 8467.0 397.5, 8368.8 397.5, 8368.8 416.0" />
+  <path class="line" d="M 8368.8 444.0 C 8368.8 462.5, 8360.3 462.5, 8360.3 481.0" />
+  <path class="line" d="M 8360.3 509.0 C 8360.3 527.5, 8355.5 527.5, 8355.5 546.0" />
+  <path class="line" d="M 8467.0 379.0 C 8467.0 397.5, 8467.0 397.5, 8467.0 416.0" />
+  <path class="line" d="M 8467.0 379.0 C 8467.0 397.5, 8565.3 397.5, 8565.3 416.0" />
+  <path class="line" d="M 8565.3 444.0 C 8565.3 462.5, 8556.8 462.5, 8556.8 481.0" />
+  <path class="line" d="M 8556.8 509.0 C 8556.8 527.5, 8552.0 527.5, 8552.0 546.0" />
+  <path class="line" d="M 8612.0 314.0 C 8612.0 332.5, 8663.5 332.5, 8663.5 351.0" />
+  <path class="line" d="M 8612.0 314.0 C 8612.0 332.5, 9000.3 332.5, 9000.3 351.0" />
+  <path class="line" d="M 9000.3 379.0 C 9000.3 397.5, 8748.5 397.5, 8748.5 416.0" />
+  <path class="line" d="M 9000.3 379.0 C 9000.3 397.5, 9000.3 397.5, 9000.3 416.0" />
+  <path class="line" d="M 9000.3 444.0 C 9000.3 462.5, 9000.3 462.5, 9000.3 481.0" />
+  <path class="line" d="M 9000.3 509.0 C 9000.3 527.5, 8842.5 527.5, 8842.5 546.0" />
+  <path class="line" d="M 9000.3 509.0 C 9000.3 527.5, 9009.3 527.5, 9009.3 546.0" />
+  <path class="line" d="M 9009.3 574.0 C 9009.3 592.5, 9009.3 592.5, 9009.3 611.0" />
+  <path class="line" d="M 9009.3 639.0 C 9009.3 657.5, 9009.3 657.5, 9009.3 676.0" />
+  <path class="line" d="M 9000.3 509.0 C 9000.3 527.5, 9167.0 527.5, 9167.0 546.0" />
+  <path class="line" d="M 9000.3 379.0 C 9000.3 397.5, 9252.0 397.5, 9252.0 416.0" />
+  <path class="line" d="M 8612.0 314.0 C 8612.0 332.5, 9337.0 332.5, 9337.0 351.0" />
+  <path class="line" d="M 8612.0 314.0 C 8612.0 332.5, 9639.8 332.5, 9639.8 351.0" />
+  <path class="line" d="M 9639.8 379.0 C 9639.8 397.5, 9422.0 397.5, 9422.0 416.0" />
+  <path class="line" d="M 9639.8 379.0 C 9639.8 397.5, 9639.8 397.5, 9639.8 416.0" />
+  <path class="line" d="M 9639.8 444.0 C 9639.8 462.5, 9639.8 462.5, 9639.8 481.0" />
+  <path class="line" d="M 9639.8 509.0 C 9639.8 527.5, 9516.0 527.5, 9516.0 546.0" />
+  <path class="line" d="M 9639.8 509.0 C 9639.8 527.5, 9648.8 527.5, 9648.8 546.0" />
+  <path class="line" d="M 9648.8 574.0 C 9648.8 592.5, 9648.8 592.5, 9648.8 611.0" />
+  <path class="line" d="M 9648.8 639.0 C 9648.8 657.5, 9648.8 657.5, 9648.8 676.0" />
+  <path class="line" d="M 9639.8 509.0 C 9639.8 527.5, 9772.5 527.5, 9772.5 546.0" />
+  <path class="line" d="M 9639.8 379.0 C 9639.8 397.5, 9857.5 397.5, 9857.5 416.0" />
+  <path class="line" d="M 5208.5 184.0 C 5208.5 202.5, 9942.5 202.5, 9942.5 221.0" />
+  <path class="line" d="M 5055.0 54.0 C 5055.0 72.5, 10027.5 72.5, 10027.5 91.0" />
+  <rect class="rule-box" x="5015.0" y="27.0" width="80.0" height="26.0" />
+  <text class="rule-text" x="5055.0" y="40.0">programa</text>
+  <rect class="rule-box" x="4982.5" y="92.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="5012.5" y="105.0">nivel</text>
+  <rect class="term-box" x="52.5" y="157.0" width="60.0" height="26.0" />
+  <text class="term-text" x="82.5" y="170.0">nivel</text>
+  <rect class="term-box" x="142.5" y="157.0" width="272.0" height="26.0" />
+  <text class="term-text" x="278.5" y="170.0">&quot;Prueba_Errores_Tipos&quot;</text>
+  <rect class="rule-box" x="5176.5" y="157.0" width="64.0" height="26.0" />
+  <text class="rule-text" x="5208.5" y="170.0">bloque</text>
+  <rect class="term-box" x="444.5" y="222.0" width="60.0" height="26.0" />
+  <text class="term-text" x="474.5" y="235.0">_|</text>
+  <rect class="rule-box" x="698.8" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="742.8" y="235.0">sentencia</text>
+  <rect class="rule-box" x="690.8" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="742.8" y="300.0">declaracion</text>
+  <rect class="rule-box" x="529.5" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="559.5" y="365.0">tipo</text>
+  <rect class="term-box" x="529.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="559.5" y="430.0">ent</text>
+  <rect class="term-box" x="614.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="644.5" y="365.0">vida</text>
+  <rect class="term-box" x="699.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="729.5" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="783.8" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="827.8" y="365.0">expresion</text>
+  <rect class="rule-box" x="783.3" y="417.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="819.3" y="430.0">literal</text>
+  <rect class="term-box" x="784.5" y="482.0" width="60.0" height="26.0" />
+  <text class="term-text" x="814.5" y="495.0">100</text>
+  <rect class="term-box" x="896.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="926.0" y="365.0">:D</text>
+  <rect class="rule-box" x="1163.5" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="1207.5" y="235.0">sentencia</text>
+  <rect class="rule-box" x="1155.5" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="1207.5" y="300.0">declaracion</text>
+  <rect class="rule-box" x="981.0" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="1011.0" y="365.0">tipo</text>
+  <rect class="term-box" x="981.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="1011.0" y="430.0">dec</text>
+  <rect class="term-box" x="1065.3" y="352.0" width="88.0" height="26.0" />
+  <text class="term-text" x="1109.3" y="365.0">velocidad</text>
+  <rect class="term-box" x="1177.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="1207.5" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="1261.8" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="1305.8" y="365.0">expresion</text>
+  <rect class="rule-box" x="1261.3" y="417.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="1297.3" y="430.0">literal</text>
+  <rect class="term-box" x="1262.5" y="482.0" width="60.0" height="26.0" />
+  <text class="term-text" x="1292.5" y="495.0">3.5</text>
+  <rect class="term-box" x="1374.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="1404.0" y="365.0">:D</text>
+  <rect class="rule-box" x="1658.5" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="1702.5" y="235.0">sentencia</text>
+  <rect class="rule-box" x="1650.5" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="1702.5" y="300.0">declaracion</text>
+  <rect class="rule-box" x="1459.0" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="1489.0" y="365.0">tipo</text>
+  <rect class="term-box" x="1459.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="1489.0" y="430.0">cad</text>
+  <rect class="term-box" x="1542.5" y="352.0" width="64.0" height="26.0" />
+  <text class="term-text" x="1574.5" y="365.0">nombre</text>
+  <rect class="term-box" x="1630.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="1660.0" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="1744.0" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="1788.0" y="365.0">expresion</text>
+  <rect class="rule-box" x="1752.0" y="417.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="1788.0" y="430.0">literal</text>
+  <rect class="term-box" x="1716.0" y="482.0" width="144.0" height="26.0" />
+  <text class="term-text" x="1788.0" y="495.0">&quot;BOLA&quot;</text>
+  <rect class="term-box" x="1886.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="1916.0" y="365.0">:D</text>
+  <rect class="rule-box" x="2213.0" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="2257.0" y="235.0">sentencia</text>
+  <rect class="rule-box" x="2205.0" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="2257.0" y="300.0">declaracion</text>
+  <rect class="rule-box" x="1971.0" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="2001.0" y="365.0">tipo</text>
+  <rect class="term-box" x="1971.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="2001.0" y="430.0">ent</text>
+  <rect class="term-box" x="2055.8" y="352.0" width="104.0" height="26.0" />
+  <text class="term-text" x="2107.8" y="365.0">nivelNumero</text>
+  <rect class="term-box" x="2184.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="2214.5" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="2319.8" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="2363.8" y="365.0">expresion</text>
+  <rect class="rule-box" x="2327.8" y="417.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="2363.8" y="430.0">literal</text>
+  <rect class="term-box" x="2271.8" y="482.0" width="184.0" height="26.0" />
+  <text class="term-text" x="2363.8" y="495.0">&quot;Nivel Uno&quot;</text>
+  <rect class="term-box" x="2483.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="2513.0" y="365.0">:D</text>
+  <rect class="rule-box" x="2784.5" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="2828.5" y="235.0">sentencia</text>
+  <rect class="rule-box" x="2776.5" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="2828.5" y="300.0">declaracion</text>
+  <rect class="rule-box" x="2568.0" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="2598.0" y="365.0">tipo</text>
+  <rect class="term-box" x="2568.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="2598.0" y="430.0">dec</text>
+  <rect class="term-box" x="2652.0" y="352.0" width="80.0" height="26.0" />
+  <text class="term-text" x="2692.0" y="365.0">gravedad</text>
+  <rect class="term-box" x="2756.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="2786.0" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="2878.5" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="2922.5" y="365.0">expresion</text>
+  <rect class="rule-box" x="2886.5" y="417.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="2922.5" y="430.0">literal</text>
+  <rect class="term-box" x="2842.5" y="482.0" width="160.0" height="26.0" />
+  <text class="term-text" x="2922.5" y="495.0">&quot;fuerte&quot;</text>
+  <rect class="term-box" x="3029.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3059.0" y="365.0">:D</text>
+  <rect class="rule-box" x="3283.8" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="3327.8" y="235.0">sentencia</text>
+  <rect class="rule-box" x="3275.8" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="3327.8" y="300.0">declaracion</text>
+  <rect class="rule-box" x="3114.0" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="3144.0" y="365.0">tipo</text>
+  <rect class="term-box" x="3114.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3144.0" y="430.0">cad</text>
+  <rect class="term-box" x="3197.5" y="352.0" width="64.0" height="26.0" />
+  <text class="term-text" x="3229.5" y="365.0">titulo</text>
+  <rect class="term-box" x="3285.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3315.0" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="3369.3" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="3413.3" y="365.0">expresion</text>
+  <rect class="rule-box" x="3368.8" y="417.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="3404.8" y="430.0">literal</text>
+  <rect class="term-box" x="3370.0" y="482.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3400.0" y="495.0">999</text>
+  <rect class="term-box" x="3481.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3511.5" y="365.0">:D</text>
+  <rect class="rule-box" x="3693.3" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="3737.3" y="235.0">sentencia</text>
+  <rect class="rule-box" x="3689.3" y="287.0" width="96.0" height="26.0" />
+  <text class="rule-text" x="3737.3" y="300.0">asignacion</text>
+  <rect class="term-box" x="3566.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3596.5" y="365.0">vida</text>
+  <rect class="term-box" x="3651.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3681.5" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="3735.8" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="3779.8" y="365.0">expresion</text>
+  <rect class="rule-box" x="3735.3" y="417.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="3771.3" y="430.0">literal</text>
+  <rect class="term-box" x="3736.5" y="482.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3766.5" y="495.0">85.5</text>
+  <rect class="term-box" x="3848.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3878.0" y="365.0">:D</text>
+  <rect class="rule-box" x="4315.8" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="4359.8" y="235.0">sentencia</text>
+  <rect class="rule-box" x="4307.8" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="4359.8" y="300.0">declaracion</text>
+  <rect class="rule-box" x="3933.0" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="3963.0" y="365.0">tipo</text>
+  <rect class="term-box" x="3933.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="3963.0" y="430.0">cad</text>
+  <rect class="term-box" x="4019.3" y="352.0" width="152.0" height="26.0" />
+  <text class="term-text" x="4095.3" y="365.0">textoMultiplicado</text>
+  <rect class="term-box" x="4197.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="4227.5" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="4448.0" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="4492.0" y="365.0">expresion</text>
+  <rect class="rule-box" x="4315.8" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="4359.8" y="430.0">expresion</text>
+  <rect class="rule-box" x="4323.8" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="4359.8" y="495.0">literal</text>
+  <rect class="term-box" x="4283.8" y="547.0" width="152.0" height="26.0" />
+  <text class="term-text" x="4359.8" y="560.0">&quot;fuego&quot;</text>
+  <rect class="term-box" x="4462.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="4492.0" y="430.0">*</text>
+  <rect class="rule-box" x="4580.3" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="4624.3" y="430.0">expresion</text>
+  <rect class="rule-box" x="4588.3" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="4624.3" y="495.0">literal</text>
+  <rect class="term-box" x="4548.3" y="547.0" width="152.0" height="26.0" />
+  <text class="term-text" x="4624.3" y="560.0">&quot;hielo&quot;</text>
+  <rect class="term-box" x="4726.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="4756.5" y="365.0">:D</text>
+  <rect class="rule-box" x="5143.3" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="5187.3" y="235.0">sentencia</text>
+  <rect class="rule-box" x="5135.3" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="5187.3" y="300.0">declaracion</text>
+  <rect class="rule-box" x="4811.5" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="4841.5" y="365.0">tipo</text>
+  <rect class="term-box" x="4811.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="4841.5" y="430.0">ent</text>
+  <rect class="term-box" x="4896.5" y="352.0" width="112.0" height="26.0" />
+  <text class="term-text" x="4952.5" y="365.0">danioRestado</text>
+  <rect class="term-box" x="5033.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5063.5" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="5254.3" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="5298.3" y="365.0">expresion</text>
+  <rect class="rule-box" x="5156.0" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="5200.0" y="430.0">expresion</text>
+  <rect class="rule-box" x="5164.0" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="5200.0" y="495.0">literal</text>
+  <rect class="term-box" x="5120.0" y="547.0" width="160.0" height="26.0" />
+  <text class="term-text" x="5200.0" y="560.0">&quot;espada&quot;</text>
+  <rect class="term-box" x="5306.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5336.5" y="430.0">-</text>
+  <rect class="rule-box" x="5390.8" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="5434.8" y="430.0">expresion</text>
+  <rect class="rule-box" x="5390.3" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="5426.3" y="495.0">literal</text>
+  <rect class="term-box" x="5391.5" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5421.5" y="560.0">10</text>
+  <rect class="term-box" x="5503.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5533.0" y="365.0">:D</text>
+  <rect class="rule-box" x="5855.5" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="5899.5" y="235.0">sentencia</text>
+  <rect class="rule-box" x="5847.5" y="287.0" width="104.0" height="26.0" />
+  <text class="rule-text" x="5899.5" y="300.0">declaracion</text>
+  <rect class="rule-box" x="5588.0" y="352.0" width="60.0" height="26.0" />
+  <text class="rule-text" x="5618.0" y="365.0">tipo</text>
+  <rect class="term-box" x="5588.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5618.0" y="430.0">ent</text>
+  <rect class="term-box" x="5673.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5703.0" y="365.0">ratio</text>
+  <rect class="term-box" x="5758.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5788.0" y="365.0">-&gt;</text>
+  <rect class="rule-box" x="5940.5" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="5984.5" y="365.0">expresion</text>
+  <rect class="rule-box" x="5842.3" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="5886.3" y="430.0">expresion</text>
+  <rect class="rule-box" x="5841.8" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="5877.8" y="495.0">literal</text>
+  <rect class="term-box" x="5843.0" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5873.0" y="560.0">100</text>
+  <rect class="term-box" x="5954.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="5984.5" y="430.0">/</text>
+  <rect class="rule-box" x="6038.8" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="6082.8" y="430.0">expresion</text>
+  <rect class="rule-box" x="6038.3" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="6074.3" y="495.0">literal</text>
+  <rect class="term-box" x="6039.5" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="6069.5" y="560.0">0</text>
+  <rect class="term-box" x="6151.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="6181.0" y="365.0">:D</text>
+  <rect class="rule-box" x="6729.8" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="6773.8" y="235.0">sentencia</text>
+  <rect class="rule-box" x="6729.8" y="287.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="6773.8" y="300.0">obstaculo</text>
+  <rect class="term-box" x="6235.3" y="352.0" width="88.0" height="26.0" />
+  <text class="term-text" x="6279.3" y="365.0">obstaculo</text>
+  <rect class="term-box" x="6350.5" y="352.0" width="208.0" height="26.0" />
+  <text class="term-text" x="6454.5" y="365.0">&quot;Trampa Falsa&quot;</text>
+  <rect class="term-box" x="6586.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="6616.5" y="365.0">en</text>
+  <rect class="rule-box" x="6901.0" y="352.0" width="96.0" height="26.0" />
+  <text class="rule-text" x="6949.0" y="365.0">coordenada</text>
+  <rect class="term-box" x="6671.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="6701.5" y="430.0">-|</text>
+  <rect class="rule-box" x="6806.8" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="6850.8" y="430.0">expresion</text>
+  <rect class="rule-box" x="6814.8" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="6850.8" y="495.0">literal</text>
+  <rect class="term-box" x="6758.8" y="547.0" width="184.0" height="26.0" />
+  <text class="term-text" x="6850.8" y="560.0">&quot;izquierda&quot;</text>
+  <rect class="term-box" x="6970.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="7000.0" y="430.0">,</text>
+  <rect class="rule-box" x="7054.3" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="7098.3" y="430.0">expresion</text>
+  <rect class="rule-box" x="7053.8" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="7089.8" y="495.0">literal</text>
+  <rect class="term-box" x="7055.0" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="7085.0" y="560.0">10</text>
+  <rect class="term-box" x="7166.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="7196.5" y="430.0">|-</text>
+  <rect class="term-box" x="7251.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="7281.5" y="365.0">:D</text>
+  <rect class="rule-box" x="8568.0" y="222.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="8612.0" y="235.0">sentencia</text>
+  <rect class="rule-box" x="8572.0" y="287.0" width="80.0" height="26.0" />
+  <text class="rule-text" x="8612.0" y="300.0">decision</text>
+  <rect class="rule-box" x="7408.0" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="7452.0" y="365.0">expresion</text>
+  <rect class="rule-box" x="7416.0" y="417.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="7452.0" y="430.0">literal</text>
+  <rect class="term-box" x="7340.0" y="482.0" width="224.0" height="26.0" />
+  <text class="term-text" x="7452.0" y="495.0">&quot;siempre_activo&quot;</text>
+  <rect class="term-box" x="7592.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="7622.5" y="365.0">?</text>
+  <rect class="rule-box" x="7957.0" y="352.0" width="64.0" height="26.0" />
+  <text class="rule-text" x="7989.0" y="365.0">bloque</text>
+  <rect class="term-box" x="7677.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="7707.5" y="430.0">_|</text>
+  <rect class="rule-box" x="7945.0" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="7989.0" y="430.0">sentencia</text>
+  <rect class="rule-box" x="7957.0" y="482.0" width="64.0" height="26.0" />
+  <text class="rule-text" x="7989.0" y="495.0">salida</text>
+  <rect class="term-box" x="7761.5" y="547.0" width="80.0" height="26.0" />
+  <text class="term-text" x="7801.5" y="560.0">&lt;&lt;</text>
+  <rect class="rule-box" x="7954.0" y="547.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="7998.0" y="560.0">expresion</text>
+  <rect class="rule-box" x="7962.0" y="612.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="7998.0" y="625.0">literal</text>
+  <rect class="term-box" x="7870.0" y="677.0" width="256.0" height="26.0" />
+  <text class="term-text" x="7998.0" y="690.0">&quot;Condicion invalida&quot;</text>
+  <rect class="term-box" x="8155.5" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="8185.5" y="560.0">:D</text>
+  <rect class="term-box" x="8240.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="8270.5" y="430.0">|_</text>
+  <rect class="rule-box" x="8423.0" y="352.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="8467.0" y="365.0">expresion</text>
+  <rect class="rule-box" x="8324.8" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="8368.8" y="430.0">expresion</text>
+  <rect class="rule-box" x="8324.3" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="8360.3" y="495.0">literal</text>
+  <rect class="term-box" x="8325.5" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="8355.5" y="560.0">1</text>
+  <rect class="term-box" x="8437.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="8467.0" y="430.0">&gt;</text>
+  <rect class="rule-box" x="8521.3" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="8565.3" y="430.0">expresion</text>
+  <rect class="rule-box" x="8520.8" y="482.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="8556.8" y="495.0">literal</text>
+  <rect class="term-box" x="8522.0" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="8552.0" y="560.0">0</text>
+  <rect class="term-box" x="8633.5" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="8663.5" y="365.0">??</text>
+  <rect class="rule-box" x="8968.3" y="352.0" width="64.0" height="26.0" />
+  <text class="rule-text" x="9000.3" y="365.0">bloque</text>
+  <rect class="term-box" x="8718.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="8748.5" y="430.0">_|</text>
+  <rect class="rule-box" x="8956.3" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="9000.3" y="430.0">sentencia</text>
+  <rect class="rule-box" x="8968.3" y="482.0" width="64.0" height="26.0" />
+  <text class="rule-text" x="9000.3" y="495.0">salida</text>
+  <rect class="term-box" x="8802.5" y="547.0" width="80.0" height="26.0" />
+  <text class="term-text" x="8842.5" y="560.0">&lt;&lt;</text>
+  <rect class="rule-box" x="8965.3" y="547.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="9009.3" y="560.0">expresion</text>
+  <rect class="rule-box" x="8973.3" y="612.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="9009.3" y="625.0">literal</text>
+  <rect class="term-box" x="8909.3" y="677.0" width="200.0" height="26.0" />
+  <text class="term-text" x="9009.3" y="690.0">&quot;Alternativa&quot;</text>
+  <rect class="term-box" x="9137.0" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="9167.0" y="560.0">:D</text>
+  <rect class="term-box" x="9222.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="9252.0" y="430.0">|_</text>
+  <rect class="term-box" x="9307.0" y="352.0" width="60.0" height="26.0" />
+  <text class="term-text" x="9337.0" y="365.0">?!</text>
+  <rect class="rule-box" x="9607.8" y="352.0" width="64.0" height="26.0" />
+  <text class="rule-text" x="9639.8" y="365.0">bloque</text>
+  <rect class="term-box" x="9392.0" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="9422.0" y="430.0">_|</text>
+  <rect class="rule-box" x="9595.8" y="417.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="9639.8" y="430.0">sentencia</text>
+  <rect class="rule-box" x="9607.8" y="482.0" width="64.0" height="26.0" />
+  <text class="rule-text" x="9639.8" y="495.0">salida</text>
+  <rect class="term-box" x="9476.0" y="547.0" width="80.0" height="26.0" />
+  <text class="term-text" x="9516.0" y="560.0">&lt;&lt;</text>
+  <rect class="rule-box" x="9604.8" y="547.0" width="88.0" height="26.0" />
+  <text class="rule-text" x="9648.8" y="560.0">expresion</text>
+  <rect class="rule-box" x="9612.8" y="612.0" width="72.0" height="26.0" />
+  <text class="rule-text" x="9648.8" y="625.0">literal</text>
+  <rect class="term-box" x="9580.8" y="677.0" width="136.0" height="26.0" />
+  <text class="term-text" x="9648.8" y="690.0">&quot;Fin&quot;</text>
+  <rect class="term-box" x="9742.5" y="547.0" width="60.0" height="26.0" />
+  <text class="term-text" x="9772.5" y="560.0">:D</text>
+  <rect class="term-box" x="9827.5" y="417.0" width="60.0" height="26.0" />
+  <text class="term-text" x="9857.5" y="430.0">|_</text>
+  <rect class="term-box" x="9912.5" y="222.0" width="60.0" height="26.0" />
+  <text class="term-text" x="9942.5" y="235.0">|_</text>
+  <rect class="term-box" x="9997.5" y="92.0" width="60.0" height="26.0" />
+  <text class="term-text" x="10027.5" y="105.0">EOF</text>
+</svg>

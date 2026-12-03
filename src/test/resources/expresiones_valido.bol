@@ -1,0 +1,16 @@
+// BOLA - Comprobación de expresiones, precedencia y potencia.
+nivel "Prueba Expresiones" _|
+    ent vida -> 60 :D
+    ent monedas -> 5 :D
+    ent herido -> 0 :D
+
+    // Precedencia: potencia ^ (asoc. derecha) antes de multiplicación y suma
+    ent a -> 2 + 3 * 4 ^ 2 :D
+    ent b -> 2 ^ 3 ^ 2 :D
+    ent c -> -2 ^ 2 :D
+    ent d -> Xx 2 + 3 xX * 4 :D
+    ent res -> 10 / 2 + 5 * 3 - 4 :D
+    ent comp -> vida >= 50 && monedas > 2 || !herido :D
+
+    << a, b, c, d, res, comp :D
+|_

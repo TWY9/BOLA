@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BOLA — Lenguaje para Diseño de Niveles de Videojuegos</title>
+  <link rel="icon" type="image/png" href="pelotita.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Barra de navegación principal -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="brand" data-route="inicio">
+        <img src="logo-bola.png" alt="Logo BOLA" class="brand-logo-img" />
+        <span class="brand-tag">.bol</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <button class="nav-link active" data-route="inicio">Inicio</button>
+        <button class="nav-link" data-route="tutorial">Tutorial Interactivo</button>
+        <button class="nav-link" data-route="editor">Editor y Consola</button>
+      </nav>
+
+      <div class="nav-status" id="apiStatus" title="Estado del backend Java ANTLR4">
+        <span class="status-dot checking"></span>
+        <span class="status-label">Conectando...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <!-- =========================================================
+         MÓDULO 1: LANDING PAGE
+         ========================================================= -->
+    <section id="vista-inicio" class="view active">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="hero-badge">
+            <img src="pelotita.png" alt="" class="pelotita-xs" />
+            <span>ANTLR4 + Visitor en Java</span>
+            <span class="sep">•</span>
+            <span>Extensión .bol</span>
+          </div>
+          <div class="hero-logo-wrap">
+            <img src="logo-bola.png" alt="BOLA" class="hero-logo-img" />
+          </div>
+          <h1>Diseña niveles de videojuegos con sintaxis <span class="accent">expresiva</span>.</h1>
+          <p class="hero-desc">
+            <strong>BOLA</strong> es un lenguaje de programación estructurado para crear, validar y simular
+            escenarios, obstáculos, recompensas, eventos y lógica de juego de forma clara y legible.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-route="editor">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              <span>Abrir Editor en Línea</span>
+            </button>
+            <button class="btn btn-secondary" data-route="tutorial">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <span>Aprender en el Tutorial</span>
+            </button>
+          </div>
+          <div class="hero-tokens">
+            <code>:D</code>
+            <code>_| |_</code>
+            <code>-| x, y |-</code>
+            <code>Xx xX</code>
+            <code>? ?? ?!</code>
+            <code>~ !~</code>
+            <code>&lt;&lt;</code>
+          </div>
+        </div>
+
+        <div class="hero-preview">
+          <div class="code-card">
+            <div class="code-card-header">
+              <div class="card-title-group">
+                <img src="pelotita.png" alt="" class="pelotita-sm" />
+                <span class="code-filename">bosque_sombras.bol</span>
+              </div>
+              <button class="btn-mini" id="btnProbarHero">Probar código</button>
+            </div>
+            <pre class="code-static" id="heroExampleCode"></pre>
+          </div>
+        </div>
+      </div>
+
+      <section class="features-section">
+        <div class="section-header">
+          <h2>¿Por qué programar en BOLA?</h2>
+          <p>Un lenguaje diseñado desde cero para estructurar niveles con claridad y validación semántica.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">
+              <img src="pelotita.png" alt="" class="pelotita-md" />
+            </div>
+            <h3>Enfocado en Videojuegos</h3>
+            <p>Instrucciones nativas para declarar <code>nivel</code>, <code>escenario</code>, <code>obstaculo</code>, <code>recompensa</code> y disparadores <code>evento ... cuando</code>.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Análisis Semántico Real</h3>
+            <p>Verificación estricta de tipos (<code>ent</code>, <code>dec</code>, <code>cad</code>), variables declaradas, división entre cero y coordenadas numéricas.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 3 21 3 21 8"/><line x1="4" y1="20" x2="21" y2="3"/><polyline points="21 16 21 21 16 21"/><line x1="15" y1="15" x2="21" y2="21"/><line x1="4" y1="4" x2="9" y2="9"/></svg>
+            </div>
+            <h3>Control de Flujo de 3 Caminos</h3>
+            <p>Decisiones con condición previa <code>?</code>, <code>??</code> y <code>?!</code>, además de repeticiones <code>~</code> y <code>!~</code> con protección contra ciclos infinitos.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Intérprete Java Integrado</h3>
+            <p>Cada ejecución en línea pasa directamente por el Lexer, Parser ANTLR4 y el patrón Visitor del backend original.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="syntax-strip">
+        <div class="strip-content">
+          <div class="strip-title-row">
+            <img src="pelotita.png" alt="" class="pelotita-md" />
+            <div>
+              <h3>¿Listo para escribir tu primer nivel en BOLA?</h3>
+              <p>Recorre las 7 lecciones paso a paso o prueba tus propios archivos <code>.bol</code> en el editor.</p>
+            </div>
+          </div>
+          <div class="strip-buttons">
+            <button class="btn btn-primary" data-route="tutorial">Ir al Tutorial</button>
+            <button class="btn btn-outline" data-route="editor">Ir al Editor</button>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- =========================================================
+         MÓDULO 2: TUTORIAL INTERACTIVO
+         ========================================================= -->
+    <section id="vista-tutorial" class="view">
+      <div class="tutorial-layout">
+        <aside class="tutorial-sidebar">
+          <div class="sidebar-title">
+            <img src="pelotita.png" alt="" class="pelotita-xs" />
+            <span>Temario de BOLA</span>
+          </div>
+          <nav class="lesson-list" id="lessonNav"></nav>
+        </aside>
+
+        <div class="tutorial-body">
+          <div class="lesson-header">
+            <span class="lesson-badge" id="lessonBadge">Lección 1 de 7</span>
+            <h1 id="lessonTitle">Introducción y Sintaxis Básica</h1>
+            <p id="lessonSubtitle"></p>
+          </div>
+
+          <div class="lesson-content" id="lessonContent"></div>
+
+          <div class="lesson-footer">
+            <button class="btn btn-outline" id="btnPrevLesson">Anterior</button>
+            <button class="btn btn-primary" id="btnNextLesson">Siguiente</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         MÓDULO 3: EDITOR Y CONSOLA EN LÍNEA
+         ========================================================= -->
+    <section id="vista-editor" class="view">
+      <div class="ide-toolbar">
+        <div class="toolbar-group">
+          <button class="btn btn-run" id="btnEjecutar" title="Ejecutar programa (Ctrl + Enter)">
+            <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+            <span>Ejecutar</span>
+          </button>
+          <select id="presetSelect" class="preset-select" aria-label="Cargar ejemplo predefinido">
+            <option value="">-- Cargar demostración --</option>
+            <option value="demo_inicial">Ejemplo inicial: Bosque de las Sombras</option>
+            <option value="precedencia">Validación: Precedencia y Lógica</option>
+            <option value="ciclos_eventos">Validación: Ciclos y Anidados</option>
+            <option value="error_semantico">Prueba de error: Variables y Tipos</option>
+            <option value="error_sintactico">Prueba de error: Sintaxis (sin :D)</option>
+          </select>
+        </div>
+
+        <div class="toolbar-group">
+          <input type="file" id="fileInput" accept=".bol" hidden />
+          <button class="btn btn-tool" id="btnImportar" title="Abrir un archivo .bol desde tu equipo">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <span>Importar .bol</span>
+          </button>
+          <button class="btn btn-tool" id="btnExportar" title="Descargar el código actual como .bol">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            <span>Exportar .bol</span>
+          </button>
+          <button class="btn btn-tool" id="btnLimpiarEditor" title="Vaciar el editor de código">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+            <span>Limpiar Editor</span>
+          </button>
+          <button class="btn btn-tool" id="btnLimpiarConsola" title="Limpiar resultados de la consola">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+            <span>Limpiar Consola</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="ide-workspace">
+        <!-- Panel izquierdo: Editor -->
+        <div class="pane editor-pane">
+          <div class="pane-header">
+            <div class="pane-title">
+              <img src="pelotita.png" alt="" class="pelotita-xs" />
+              <span>Editor de Código</span>
+              <span class="file-pill" id="currentFileName">programa.bol</span>
+            </div>
+            <span class="cursor-pos" id="cursorPos">Ln 1, Col 1</span>
+          </div>
+          <div class="editor-shell">
+            <div class="line-numbers" id="lineNumbers" aria-hidden="true">1</div>
+            <div class="editor-area-wrap">
+              <pre class="code-highlight" id="codeHighlight" aria-hidden="true"></pre>
+              <textarea
+                id="codeEditor"
+                class="code-textarea"
+                spellcheck="false"
+                autocomplete="off"
+                autocapitalize="off"
+                aria-label="Editor de código BOLA"
+              ></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Panel derecho: Consola y Tabla de Símbolos -->
+        <div class="pane console-pane">
+          <div class="pane-header">
+            <div class="console-tabs">
+              <button class="console-tab active" data-ctab="salida">Consola de Salida</button>
+              <button class="console-tab" data-ctab="simbolos">
+                Tabla de Símbolos <span class="badge-count" id="symbolCount">0</span>
+              </button>
+            </div>
+            <span class="exec-meta" id="execMeta">Listo para ejecutar</span>
+          </div>
+
+          <div class="console-body active" id="tab-salida">
+            <div class="console-output" id="consoleOutput">
+              <div class="console-placeholder">
+                Presiona <strong>Ejecutar</strong> (o <code>Ctrl + Enter</code>) para enviar el código al intérprete Java (ANTLR4 + BolaCustomVisitor).
+              </div>
+            </div>
+          </div>
+
+          <div class="console-body" id="tab-simbolos">
+            <div class="symbols-wrapper" id="symbolsOutput">
+              <div class="console-placeholder">
+                Ejecuta un programa válido para inspeccionar las variables registradas en la Tabla de Símbolos.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <img src="pelotita.png" alt="" class="pelotita-xs" />
+    <p>BOLA · Lenguajes y Autómatas II · Backend ANTLR4 + Visitor en Java · Ejecución Real Local</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

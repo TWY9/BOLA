@@ -1,0 +1,28 @@
+nivel "Prueba_Errores_Variables" _|
+    ent vida -> 100 :D
+    cad jugador -> "Guerrero" :D
+
+    // Variable no declarada en asignacion
+    monedas -> 50 :D
+
+    // Variable no declarada en expresion
+    ent totalItems -> vida + pociones :D
+
+    // Variable duplicada
+    ent vida -> 200 :D
+
+    // Redeclaracion con distinto tipo
+    dec jugador -> 1.5 :D
+
+    // Variable no declarada en condicion
+    enemigos > 0 ? _|
+        << "Alerta de enemigos" :D
+    |_ enemigos == 0 ?? _|
+        << "Zona despejada" :D
+    |_ ?! _|
+        << "Estado desconocido" :D
+    |_
+
+    // Variable no declarada en salida
+    << "Jugador con arma:", arma :D
+|_

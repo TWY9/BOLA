@@ -1,0 +1,25 @@
+[
+  {
+    "url": "http://localhost:8080/api/ejecutar",
+    "method": "POST",
+    "requestHeaders": {
+      "sec-ch-ua-platform": "\"Linux\"",
+      "Referer": "http://localhost:8080/",
+      "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "sec-ch-ua": "\"Chromium\";v=\"158\", \"Not.A/Brand\";v=\"24\", \"Brave\";v=\"158\"",
+      "Content-Type": "application/json",
+      "sec-ch-ua-mobile": "?0"
+    },
+    "postData": "{\"codigo\":\"nivel \\\"Decisiones en BOLA\\\" _|\\n    ent vida -> 75 :D\\n    ent escudo -> 1 :D\\n\\n    vida > 50 ? _|\\n        escudo == 1 ? _|\\n            << \\\"Estado optimo: vida alta y escudo activo\\\" :D\\n        |_ escudo == 0 ?? _|\\n            << \\\"Vida alta, pero sin escudo\\\" :D\\n        |_ ?! _|\\n            << \\\"Estado de escudo desconocido\\\" :D\\n        |_\\n    |_ vida > 0 ?? _|\\n        << \\\"Advertencia: poca vida\\\" :D\\n    |_ ?! _|\\n        << \\\"Derrota\\\" :D\\n    |_\\n|_\"}",
+    "status": 200,
+    "responseHeaders": {
+      "Access-control-allow-headers": "Content-Type",
+      "Access-control-allow-origin": "*",
+      "Content-length": "239",
+      "Date": "Tue, 01 Dec 2026 14:52:10 GMT",
+      "Content-type": "application/json; charset=UTF-8",
+      "Access-control-allow-methods": "GET, POST, OPTIONS"
+    },
+    "responseBody": "{\"exito\":true,\"erroresSintacticos\":0,\"tiempoMs\":1,\"salida\":[\"Estado optimo: vida alta y escudo activo\"],\"errores\":[],\"simbolos\":[{\"nombre\":\"vida\",\"tipo\":\"ent\",\"valor\":\"75\",\"linea\":2},{\"nombre\":\"escudo\",\"tipo\":\"ent\",\"valor\":\"1\",\"linea\":3}]}"
+  }
+]
