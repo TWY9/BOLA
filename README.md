@@ -2,7 +2,16 @@
 
 **Asignatura:** Lenguajes y Autómatas II  
 **Docente:** M.S.C. Alma Lilia Núñez González  
-**Lenguaje:** BOLA (Diseño de niveles de videojuegos, extensión `.bol`)
+**Lenguaje:** BOLA (Diseño de niveles de videojuegos, extensión `.bol`)  
+**Repositorio:** https://github.com/TWY9/BOLA
+
+### Integrantes del equipo
+
+| Nombre | No. de control |
+|---|---|
+| Marco Antonio Vázquez Ponce | 23120524 |
+| José Antonio Hernández Hernández | 23120514 |
+| Natalia Guadalupe Corona Camarena | 23120532 |
 
 ---
 
@@ -27,6 +36,17 @@ Adaptador Seguro (BolaInterpreter.java)
           ▼
 Intérprete Original (BolaLexer + BolaParser + BolaCustomVisitor)
 ```
+
+**Formato de la API.** Petición `POST /api/ejecutar` con cuerpo `{"codigo": "<programa BOLA>"}`. Respuesta JSON:
+
+| Campo | Contenido |
+|---|---|
+| `exito` | `true` si no hubo errores léxicos, sintácticos ni semánticos |
+| `salida` | Lista de líneas impresas por la instrucción `<<` |
+| `errores` | Lista de mensajes de error con su línea (y columna en léxicos/sintácticos) |
+| `simbolos` | Tabla de símbolos: `nombre`, `tipo`, `valor` final y `linea` de declaración |
+| `erroresSintacticos` | Número de errores sintácticos reportados por ANTLR4 |
+| `tiempoMs` | Tiempo de ejecución en milisegundos |
 
 ---
 
@@ -93,3 +113,10 @@ Luego abre tu navegador en: **http://localhost:8080**. Se detiene con `Ctrl + C`
 mvn compile exec:java -Dexec.mainClass="com.bola.Main" -Dexec.args="bosque_valido.bol"
 ```
 
+
+---
+
+## 5. Documentación y evidencias
+
+- [EVIDENCIAS_PRUEBAS.md](EVIDENCIAS_PRUEBAS.md): casos de prueba con capturas (ejecución correcta, errores léxicos, sintácticos y semánticos, importación, exportación, comunicación HTTP con el backend y ejecución segura). Las capturas están en [`evidencias/`](evidencias/).
+- [DOCUMENTACION_BOLA.md](DOCUMENTACION_BOLA.md): documentación del lenguaje BOLA de las fases 1 a 3 (propuesta y especificación, implementación de la gramática y pruebas con árbol sintáctico).
